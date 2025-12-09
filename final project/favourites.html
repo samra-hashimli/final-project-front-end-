@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/styles/favourites.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="nav-logo" id="nav-logo">
+                <img src="./assets/images/Logo.svg" alt="">
+            </div>
+            <div class="search-bar">
+                <div class="search-icon"><a href="#"><i class="fa-solid fa-magnifying-glass fa-lg" style="color: #596780;"></i></a></div>
+                <input type="text" placeholder="Search something here">
+                <div class="filter-icon"><a href="#"><i class="fa-solid fa-sliders fa-lg" style="color: #596780;"></i></a></div>
+            </div>
+            <div class="nav-icons">
+                <div class="icon heart"><a href="./favourites.html"><i class="fa-solid fa-heart fa-lg" style="color: #596780;"></i></a></div>
+                <div class="icon notific" onclick="showNotificationAlert()">
+                    <a href="#"><i class="fa-solid fa-bell fa-lg" style="color: #596780;"></i></a>
+                  </div>
+                <div class="icon settings"><i class="fa-solid fa-gear fa-lg" style="color: #596780;"></i></div>
+                <div class="profile"><img src="./assets/images/profile.svg" alt=""></div>
+                <div id="menu-popup">
+                    <button class="value">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/></svg>
+                      Public profile
+                    </button>
+                    <button class="value">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2zm1 15h-2v-2h2zm0-4h-2V7h2z"/></svg>
+                      Account
+                    </button>
+                    <button class="value">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 22a1 1 0 0 1-1-1v-1.07a8.001 8.001 0 0 1-5.938-5.938H4a1 1 0 0 1 0-2h1.062a8.001 8.001 0 0 1 5.938-5.938V3a1 1 0 0 1 2 0v1.062a8.001 8.001 0 0 1 5.938 5.938H20a1 1 0 0 1 0 2h-1.062a8.001 8.001 0 0 1-5.938 5.938V21a1 1 0 0 1-1 1z"/></svg>
+                      Appearance
+                    </button>
+                  </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="fav-text container">
+            Favourites:
+        </div>
+        <div class="car-cards container"></div>
+    </main>
+    <footer class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                    <img src="./assets/images/Logo.svg" alt="">
+                    <p>Our vision is to provide convenience and help increase your sales business.</p>
+            </div>
+            <div class="footer-nav">
+                <div class="footer-infos">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#">How it works</a></li>
+                        <li><a href="#">Featured</a></li>
+                        <li><a href="#">Partnership</a></li>
+                        <li><a href="#">Business Relation</a></li>
+                      </ul>
+                </div>
+                <div class="footer-infos">
+                    <h3>Community</h3>
+                    <ul>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Podcast</a></li>
+                        <li><a href="#">Invite a friend</a></li>
+                      </ul>
+                </div>
+                <div class="footer-infos">
+                    <h3>Socials</h3>
+                    <ul>
+                        <li><a href="#">Discord</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Facebook</a></li>
+                      </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Privacy & Policy</p>
+            <p>Terms & Condition</p>
+        </div>
+    </footer>
+    <script src="./assets/js/favourites.js"></script>
+</body>
+</html>

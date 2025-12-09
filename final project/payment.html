@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./assets/styles/payment.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="container">
+            <div class="nav-logo" id="nav-logo">
+                <img src="./assets/images/Logo.svg" alt="">
+            </div>
+            <div class="nav-icons">
+                <div class="icon heart"><a href="./favourites.html"><i class="fa-solid fa-heart fa-lg" style="color: #596780;"></i></a></div>
+                <div class="icon notific" onclick="showNotificationAlert()">
+                    <a href="#"><i class="fa-solid fa-bell fa-lg" style="color: #596780;"></i></a>
+                  </div>
+                <div class="icon settings"><i class="fa-solid fa-gear fa-lg" style="color: #596780;"></i></div>
+                <div class="profile"><img src="./assets/images/profile.svg" alt=""></div>
+                <div id="menu-popup">
+                    <button class="value">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/></svg>
+                      Public profile
+                    </button>
+                    <button class="value">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 10 10A10.011 10.011 0 0 0 12 2zm1 15h-2v-2h2zm0-4h-2V7h2z"/></svg>
+                      Account
+                    </button>
+                    <button class="value">
+                      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 22a1 1 0 0 1-1-1v-1.07a8.001 8.001 0 0 1-5.938-5.938H4a1 1 0 0 1 0-2h1.062a8.001 8.001 0 0 1 5.938-5.938V3a1 1 0 0 1 2 0v1.062a8.001 8.001 0 0 1 5.938 5.938H20a1 1 0 0 1 0 2h-1.062a8.001 8.001 0 0 1-5.938 5.938V21a1 1 0 0 1-1 1z"/></svg>
+                      Appearance
+                    </button>
+                  </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <div class="main-part container">
+            <div class="payment-cards">
+                <div class="billing-info-card">
+                    <div class="card-title">
+                        <h2>Billing Info</h2>
+                    </div>
+                    <div class="info-text">
+                        <p>Please enter your billing info</p>
+                        <p>Step 1 of 4</p>
+                    </div>
+                    <div class="inputs">
+                        <div class="name-input">
+                            <h4>Name</h4>
+                            <input type="text" placeholder="Your name" required>
+                        </div>
+                        <div class="phone-input">
+                            <h4>Phone Number</h4>
+                            <input type="text" placeholder="Phone number" required>
+                        </div>
+                        <div class="adress-input">
+                            <h4>Adress</h4>
+                            <input type="text" placeholder="Adress" required>
+                        </div>
+                        <div class="town-input">
+                            <h4>Town / City</h4>
+                            <input type="text" placeholder="Town or city" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="rental-info-part">
+                    <div class="card-title">
+                        <h2>Billing Info</h2>
+                    </div>
+                    <div class="info-text">
+                        <p>Please select your rental date</p>
+                        <p>Step 2 of 4</p>
+                    </div>
+                    <div class="pick-up">
+                        <input type="radio" required name="pick">
+                        <p>Pick - Up</p>
+                    </div>
+                    <div class="pick-up-inputs">
+                        <div class="left-column-inputs">
+                            <div class="location-input">
+                                <h4>Locations</h4>
+                                <input type="text" placeholder="Enter your city" required>
+                            </div>
+                            <div class="time-input">
+                                <h4>Time</h4>
+                                <input type="text" placeholder="Enter your time" required>
+                            </div>
+                        </div>
+                        <div class="date-input">
+                            <h4>Date</h4>
+                            <input type="text" placeholder="Enter your date" required>
+                        </div>
+                    </div>
+                    <div class="pick-off">
+                        <input type="radio" required name="pick">
+                        <p>Pick - Off</p>
+                    </div>
+                    <div class="pick-off-inputs">
+                        <div class="left-column-inputs">
+                            <div class="location-input">
+                                <h4>Locations</h4>
+                                <input type="text" placeholder="Enter your city" required>
+                            </div>
+                            <div class="time-input">
+                                <h4>Time</h4>
+                                <input type="text" placeholder="Enter your time" required>
+                            </div>
+                        </div>
+                        <div class="date-input">
+                            <h4>Date</h4>
+                            <input type="text" placeholder="Select your date" required>
+                        </div>
+                    </div>
+                </div>
+                <div class="payment-method-card">
+                    <div class="card-title">
+                        <h2>Payment Method</h2>
+                    </div>
+                    <div class="info-text">
+                        <p>Please enter your payment method</p>
+                        <p>Step 3 of 4</p>
+                    </div>
+                    <div class="payment-form">
+                        <div class="filter">
+                            <div class="credit-card">
+                                <input type="radio" required>
+                                <p>Credit Card</p>
+                            </div>
+                            <img src="./assets/images/Visa.svg" alt="">
+                        </div>
+                        <div class="form-inputs">
+                            <div class="number-input">
+                                <h4>Card Number</h4>
+                                <input type="text" placeholder="Card number" required>
+                            </div>
+                            <div class="expration-date-input">
+                                <h4>Expration Date</h4>
+                                <input type="text" placeholder="DD / MM / YY" required>
+                            </div>
+                            <div class="card-holder-input">
+                                <h4>Card Holder</h4>
+                                <input type="text" placeholder="Card holder" required>
+                            </div>
+                            <div class="cvc-input">
+                                <h4>CVC</h4>
+                                <input type="password" placeholder="CVC" required>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="paypal">
+                        <div class="filter-method">
+                            <input type="radio" name="card" required>
+                            <p>Paypal</p>
+                        </div>
+                        <img src="./assets/images/PayPal.svg" alt="">
+                    </div>
+                    <div class="bitcoin" >
+                        <div class="filter-method">
+                            <input type="radio" name="card" required>
+                            <p>Bitcoin</p>
+                        </div>
+                        <img src="./assets/images/Bitcoin.svg" alt="">
+                    </div>
+                </div>
+                <div class="confirmation-part">
+                    <div class="card-title">
+                        <h2>Confirmation</h2>
+                    </div>
+                    <div class="info-text">
+                        <p>We are getting to the end. Just few clicks and your rental is ready!</p>
+                        <p>Step 4 of 4</p>
+                    </div>
+                    <div class="agreement">
+                            <div class="choice">
+                                <input type="checkbox" name="" id="" required>
+                                <p>I agree with sending an Marketing and newsletter emails. No spam, promissed!</p>
+                            </div>
+                            <div class="choice">
+                                <input type="checkbox" name="" id="" required>
+                                <p>I agree with our terms and conditions and privacy policy.</p>
+                            </div>
+                            <button id="rentNow">Rent Now</button>
+                    </div>
+                    <div class="security-text">
+                        <img src="./assets/images/ic-security-safety.svg" alt="" srcset="">
+                        <h4>All your data are safe</h4>
+                        <p>We are using the most advanced security to provide you the best experience ever.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="rental-summery">
+                <div class="upper-part">
+                    <div class="header-text">
+                        <h3>Rental Summary</h3>
+                        <p>Prices may change depending on the length of the rental and the price of your rental car.</p>
+                    </div>
+                    <div class="about-nissan">
+                        <img src="./assets/images/Look.svg" alt="" srcset="" >
+                        <div class="nissan-text" >
+                            <h1></h1>
+                            <div class="reviewers" style="margin-top: 8px;">
+                                <img src="./assets/images/Review Star.svg" alt="" srcset="" >
+                                <p>440+ Reviewer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lower-part">
+                    <div class="price">
+                        <h4>Subtotal</h4>
+                        <p>$80.00</p>
+                    </div>
+                    <div class="price">
+                        <h4>Tax</h4>
+                        <p>$0</p>
+                    </div>
+                    <div class="input">
+                        <input type="text" placeholder="Apply promo code">
+                    </div>
+                    <div class="total-price-part">
+                        <div class="total-price-text">
+                            <h3>Total Rental Price</h3>
+                            <p>Overall price and includes rental discount</p>
+                        </div>
+                        <div class="total-price">
+                            $80.00
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer class="container">
+        <div class="footer-content">
+            <div class="footer-brand">
+                    <img src="./assets/images/Logo.svg" alt="">
+                    <p>Our vision is to provide convenience and help increase your sales business.</p>
+            </div>
+            <div class="footer-nav">
+                <div class="footer-infos">
+                    <h3>About</h3>
+                    <ul>
+                        <li><a href="#">How it works</a></li>
+                        <li><a href="#">Featured</a></li>
+                        <li><a href="#">Partnership</a></li>
+                        <li><a href="#">Business Relation</a></li>
+                      </ul>
+                </div>
+                <div class="footer-infos">
+                    <h3>Community</h3>
+                    <ul>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Podcast</a></li>
+                        <li><a href="#">Invite a friend</a></li>
+                      </ul>
+                </div>
+                <div class="footer-infos">
+                    <h3>Socials</h3>
+                    <ul>
+                        <li><a href="#">Discord</a></li>
+                        <li><a href="#">Instagram</a></li>
+                        <li><a href="#">Twitter</a></li>
+                        <li><a href="#">Facebook</a></li>
+                      </ul>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Privacy & Policy</p>
+            <p>Terms & Condition</p>
+        </div>
+    </footer>
+    <script src="./assets/js/payment.js"></script>
+</body>
+</html>

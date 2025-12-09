@@ -1,0 +1,512 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+.container{
+    max-width: 1440px;
+    width: 100%;
+    margin:40px auto;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    gap: 64px;
+}
+.nav-logo{
+    cursor: pointer;
+}
+/* NAVBAR ICONS */
+.nav-icons{
+    margin-left: auto;
+    display: flex;
+    gap: 20px;
+}
+.nav-icons .icon{
+    width: 44px;
+    height: 44px;
+    border: 1px solid #C3D4E9;
+    border-radius: 90px;
+    padding-top: 10px;
+    text-align: center;
+    position: relative;
+}
+.nav-icons .heart:hover{
+    border: 1px solid #8e969e;
+}
+.nav-icons .settings:hover{
+    border: 1px solid #8e969e;
+}
+.nav-icons .notific:hover{
+    border: 1px solid #8e969e;
+}
+
+#menu-popup {
+  position: absolute;
+  top: 83px;
+  right: 0;
+  background: #ffffff;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  width: 220px;
+  padding: 10px;
+  margin-right: 100px;
+  display: none;
+  z-index: 10;
+}
+.value {
+  background-color: transparent;
+  border: none;
+  padding: 12px;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  border-radius: 6px;
+  width: 100%;
+  transition: background-color 0.2s;
+}
+.value:hover {
+  background-color: #f0f0f0;
+}
+.value svg {
+  width: 18px;
+  height: 18px;
+  fill: #333;
+}
+
+/* MAIN PART */
+main{
+    background-color: #F6F7F9;
+}
+.main-part{
+    display: flex;
+    gap: 80px;
+    padding-top: 32px;
+}
+/* BILLING INFO CARD */
+.billing-info-card{
+    width: 852px;
+    height: 336px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 24px 30px;
+}
+.card-title h2{
+    font-size: 20px;
+    color: #1A202C;
+}
+.info-text{
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    color: #90A3BF;
+    padding-top: 4px;
+}
+.inputs{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto; 
+    gap: 24px;
+    margin-top: 32px;
+}
+.inputs h4{
+    font-size: 16px;
+    color: #1A202C;
+    margin-bottom: 16px;
+}
+.inputs input{
+    width: 368px;
+    height: 56px;
+    border-radius: 10px;
+    border: none;
+    background-color: #F6F7F9;
+    padding-left: 32px;
+}
+.inputs input::placeholder{
+    font-size: 14px;
+    color: #90A3BF;
+}
+
+/* RENTAL INFO CARD */
+.rental-info-part{
+    width: 852px;
+    height: 670px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 24px 30px;
+}
+.pick-up, .pick-off{
+    display: flex;
+    gap: 8px;
+    margin-top: 32px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+.pick-up-inputs{
+    display: flex;
+    gap: 40px;
+}
+.pick-off-inputs{
+    display: flex;
+    gap: 40px;
+}
+.time-input{
+    margin-top: 24px;
+}
+.pick-up-inputs input{
+    width: 368px;
+    height: 56px;
+    border-radius: 10px;
+    border: none;
+    background-color: #F6F7F9;
+    padding-left: 32px; 
+}
+
+.pick-up-inputs h4{
+    font-size: 16px;
+    color: #1A202C;
+    margin-bottom: 16px;
+}
+.pick-up-inputs input::placeholder{
+    font-size: 14px;
+    color: #90A3BF;
+}
+
+.location-input, .time-input, .date-input {
+    position: relative;
+}
+
+.location-input i, .time-input i{
+    position: absolute;
+    right: 27px;
+    top: 68%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    font-size: 14px;
+}
+
+.date-input i{
+    position: absolute;
+    right: 26px;
+    top: 30%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    font-size: 14px;
+}
+.pick-off-inputs input{
+    width: 368px;
+    height: 56px;
+    border-radius: 10px;
+    border: none;
+    background-color: #F6F7F9;
+    padding-left: 32px; 
+}
+
+.pick-off-inputs h4{
+    font-size: 16px;
+    color: #1A202C;
+    margin-bottom: 16px;
+}
+.pick-off-inputs input::placeholder{
+    font-size: 14px;
+    color: #90A3BF;
+}
+
+/* PAYMENT METHOD CARD */
+.payment-method-card{
+    width: 852px;
+    height: 635px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 24px 30px;
+}
+.credit-card{
+    display: flex;
+    gap: 8px;
+    font-weight: 600;
+}
+.filter{
+    display: flex;
+    justify-content: space-between
+}
+.payment-form{
+    background-color: #F6F7F9;
+    width: 804px;
+    height: 308px;
+    border-radius: 10px;
+    margin-top: 32px;
+    padding: 25px;
+}
+.form-inputs{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto; 
+    gap: 24px;
+    margin-top: 32px;
+}
+.form-inputs h4{
+    font-size: 16px;
+    color: #1A202C;
+    margin-bottom: 16px;
+}
+.form-inputs input{
+    width: 368px;
+    height: 56px;
+    border-radius: 10px;
+    border: none;
+    background-color: #ffffff;
+    padding-left: 32px;
+}
+.form-inputs input::placeholder{
+    font-size: 14px;
+    color: #90A3BF;
+}
+.filter-method{
+    display: flex;
+    gap: 8px;
+    margin-top: 32px;
+    margin-bottom: 24px;
+    font-weight: 600;
+}
+.paypal{
+    display: flex;
+    justify-content: space-between;
+    background-color: #F6F7F9;
+    border-radius: 10px;
+    margin-top: 24px;
+    padding: 0px 32px;
+}
+.bitcoin{
+    display: flex;
+    justify-content: space-between;
+    background-color: #F6F7F9;
+    border-radius: 10px;
+    margin-top: 24px;
+    padding: 0px 32px;
+}
+
+/* CONFIRMATION PART */
+.confirmation-part{
+    width: 852px;
+    height: 475px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 24px 30px;
+}
+.agreement{
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    margin-top: 32px;
+}
+.choice{
+    display: flex;
+    gap: 20px;
+    background-color: #F6F7F9;
+    height: 56px;
+    width: 804px;
+    padding: 16px 34px;
+    border-radius: 10px;
+
+}
+.choice p{
+    font-size: 16px;
+    color: #1F2544;
+    font-weight: 600;
+}
+button{
+    background-color: #3563E9;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 12px;
+    width: 140px;
+    height: 56px;
+    transition: all 0.9s ease;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: 600;
+}
+button:hover{
+    border-radius: 30px;
+    font-size: 14px;
+}
+.security-text{
+    margin-top: 32px;
+}
+.security-text h4{
+    color: #1A202C;
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 16px;
+    margin-bottom: 8px;
+}
+.security-text p{
+    font-size: 14px;
+    color: #90A3BF;
+}
+
+/* PEYMENT CARD */
+.payment-cards{
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    padding-bottom: 32px;
+}
+
+/* RENTAL SUMMARY CARD */
+.rental-summery{
+    width: 492px;
+    height: 560px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 24px 30px;
+}
+.header-text{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: 32px;
+}
+.header-text h3{
+    font-size: 20px;
+    color: #1A202C;
+}
+.header-text p{
+    font-size: 14px;
+    color: #90A3BF;
+    width: 444px;
+}
+.about-nissan{
+    display: flex;
+    gap: 16px;
+    padding-bottom: 32px;
+}
+.about-nissan{
+    color: #1A202C;
+}
+.reviewers{
+    display: flex;
+    gap: 10px;
+}
+.reviewers p{
+    font-size: 14px;
+    color: #596780;
+}
+
+.upper-part{
+    border-bottom: 1px solid #c3d4e9b3;
+    margin-bottom: 32px;
+}
+.price{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 24px;
+}
+.price h4{
+    font-size: 16px;
+    color: #90A3BF;
+    font-weight: 500;
+}
+.price p{
+    color: #1A202C;
+    font-size: 16px;
+    font-weight: 600;
+}
+.input input{
+    width: 430px;
+    height: 56px;
+    border-radius: 10px;
+    border: none;
+    background-color: #F6F7F9;
+    padding-left: 32px;
+}
+.input input::placeholder{
+    font-size: 14px;
+    color: #90A3BF;
+}
+.total-price-part{
+    margin-top: 32px;
+    display: flex;
+    gap: 32px;
+}
+.total-price-text{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-bottom: 32px;
+}
+.total-price-text h3{
+    font-size: 20px;
+    color: #1A202C;
+}
+.total-price-text p{
+    font-size: 14px;
+    color: #90A3BF;
+}
+.total-price{
+    color: #1A202C;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+/* FOOTER PART */
+.footer-content{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 60px;
+    border-bottom: 1px solid #9d9d9d63;
+}
+
+/* FOOTER BRAND */
+.footer-brand p{
+    width: 292px;
+    font-size: 16px;
+    color: #545151;
+    margin-top: 18px;
+}
+
+/* FOOTER NAVBAR */
+.footer-nav{
+    display: flex;
+    gap: 80px;
+    padding-right: 50px;
+    padding-bottom:40px ;
+}
+
+/* FOOTER INFORMATIONS */
+.footer-infos h3{
+    font-size: 20px;
+    color: #1A202C;
+    margin-bottom: 23px;
+}
+.footer-infos ul{
+    list-style-type: none;
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+.footer-infos ul li a{
+    color: #545151;
+    text-decoration: none;
+}
+
+/* FOOTER BOTTOM */
+.footer-bottom{
+    display: flex;
+    justify-content: end;
+    gap: 60px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #1A202C;
+    cursor: pointer;
+    margin-top: 36px;
+}
+
+
+
+
